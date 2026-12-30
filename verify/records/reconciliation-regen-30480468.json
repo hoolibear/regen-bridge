@@ -1,0 +1,580 @@
+{
+  "schema": "axlregen-exit-reconciliation/v1",
+  "startedAt": "2026-12-30T20:27:13.418Z",
+  "finishedAt": "2026-12-30T20:30:00.369Z",
+  "unit": "uregen (10^-6 REGEN); every amount is an exact integer string",
+  "regen": {
+    "chainId": "regen-1",
+    "height": 30480468,
+    "blockHash": "89DC2ED70E1101238EC57D3AA3FFE7C08AAAC2B656AC13085E2117774B11DE4F",
+    "blockTime": "2026-12-30T20:26:55.090088286Z",
+    "sources": [
+      "https://regen-api.polkachu.com",
+      "https://rest-regen.ecostake.com",
+      "http://public-rpc.regen.vitwit.com:1317"
+    ],
+    "channel": "channel-48",
+    "channelState": "STATE_OPEN",
+    "connection": "connection-85",
+    "counterpartyChainId": "axelar-dojo-1",
+    "escrowAddress": "regen19xpt04xkxxnlnxcze9cje78c2jsa2vkyfy6v6p",
+    "escrowUregen": "22583801426760",
+    "totalSupplyUregen": "239818399612968",
+    "ibcTotalEscrowAllChannelsUregen": "35982128023853",
+    "escrows": {
+      "channel-0": "14942573",
+      "channel-1": "13260145740556",
+      "channel-2": "100005",
+      "channel-10": "115408",
+      "channel-11": "68855095150",
+      "channel-26": "2220004",
+      "channel-27": "27005",
+      "channel-28": "12701549303",
+      "channel-40": "6010004",
+      "channel-44": "555555",
+      "channel-45": "104040504",
+      "channel-47": "420004",
+      "channel-48": "22583801426760",
+      "channel-49": "500004",
+      "channel-50": "108225",
+      "channel-55": "21681",
+      "channel-62": "56398839413",
+      "channel-69": "1440004",
+      "channel-100": "92510081",
+      "channel-147": "10004",
+      "channel-158": "2351610"
+    },
+    "pendingOut": [
+      {
+        "sequence": "58",
+        "amountUregen": null,
+        "denom": null,
+        "txhash": null
+      }
+    ]
+  },
+  "axelar": {
+    "chainId": "axelar-dojo-1",
+    "height": 40035969,
+    "blockHash": "E3AC188F974C8351F9AC9661D9E301AF319DFAAA53CD3734638092DDC81A6164",
+    "blockTime": "2026-12-30T20:27:08.989680367Z",
+    "sources": [
+      "https://axelar-api.polkachu.com",
+      "https://axelar-rest.publicnode.com",
+      "https://axelar-lcd.qubelabs.io"
+    ],
+    "channel": "channel-29",
+    "voucherDenom": "ibc/5336218FAC4BC06222A3FDD158602CBAAAAE1B16D4B738732C03F6ABDDB1E948",
+    "voucherSupply": "22583801426756",
+    "owners": [
+      {
+        "address": "axelar12prpts3j40saegfp9r48603mrslt9z8mgn0y4a",
+        "amount": "9129313144"
+      },
+      {
+        "address": "axelar189un39w3v6fyter8wpskzvq5txvftg5vfrjm0n",
+        "amount": "4010000"
+      },
+      {
+        "address": "axelar1atuap9kfnt6y8ykvn3437e7j3z8qffh3y99n9a",
+        "amount": "119000"
+      },
+      {
+        "address": "axelar1esasltmhqtela28k5s6rkmxjtsm0hqkcx6yd23",
+        "amount": "1000000"
+      },
+      {
+        "address": "axelar1h67gvh4e3guq87laf4qjmdnh2529twatxzx3xw2j5shgg6mvnnrqg4n9x0",
+        "amount": "22569390677905"
+      },
+      {
+        "address": "axelar1hyav29jdpmesg6mal7acmkpjdywjkvlsugtch3",
+        "amount": "3500000"
+      },
+      {
+        "address": "axelar1k4flz542uu5qlw7t069lqn7enylku4ger7nwd5",
+        "amount": "449066"
+      },
+      {
+        "address": "axelar1pqqfwns97rjltxd8858ts3f0djcurwa2mje6za",
+        "amount": "12000"
+      },
+      {
+        "address": "axelar1pr2tt0acq72fqx379v9cdxrrlsxx3sasl8r85n",
+        "amount": "113057"
+      },
+      {
+        "address": "axelar1qk4l7hv846w2e9kzlvk8d9j7c4wgdk53a0tfvt",
+        "amount": "1000"
+      },
+      {
+        "address": "axelar1t7kpmh5nlxxeqrvzlcf2j2laftpq0gvk5825w7",
+        "amount": "1312300"
+      },
+      {
+        "address": "axelar1v6s2ssda3p7667x5c5c0nn77rn7kkrc68ed7x5",
+        "amount": "2400"
+      },
+      {
+        "address": "axelar1w99d6y2c4v272ntg7lyr8c23a406q8rhmyc45g",
+        "amount": "501000"
+      },
+      {
+        "address": "axelar1y2gz8vgmfn0q7r9xssq7f6qpmyzzt86kye8jsr",
+        "amount": "5270415884"
+      }
+    ],
+    "evmEscrowAddress": "axelar1h67gvh4e3guq87laf4qjmdnh2529twatxzx3xw2j5shgg6mvnnrqg4n9x0",
+    "regenChainActivated": true,
+    "registeredChains": [
+      "Avalanche",
+      "Axelarnet",
+      "Ethereum",
+      "Fantom",
+      "Moonbeam",
+      "Polygon",
+      "arbitrum",
+      "base",
+      "binance",
+      "blast",
+      "celo",
+      "filecoin",
+      "fraxtal",
+      "kava",
+      "linea",
+      "mantle",
+      "optimism",
+      "regen",
+      "scroll"
+    ],
+    "pendingOut": [
+      {
+        "sequence": "2597",
+        "amountUregen": null,
+        "denom": null,
+        "txhash": null
+      }
+    ]
+  },
+  "evm": [
+    {
+      "chain": "Avalanche",
+      "chainId": 43114,
+      "token": "0x83ecB7c4C295563a9a7C4267Fd3B800E06366727",
+      "gateway": "0x5029C0EFf6C34351a0CEc334542cDb22c7928f78",
+      "finality": "finalized",
+      "blockNumber": 104478769,
+      "blockHash": "0x6068de419a2f510be626784997d7dbe1cc27ff010dd1133ea27583197649293d",
+      "totalSupply": "0",
+      "sources": [
+        "https://api.avax.network/ext/bc/C/rpc",
+        "https://avalanche-c-chain-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "Ethereum",
+      "chainId": 1,
+      "token": "0x21C960a2948Af0599dEADD605cd47170E813857E",
+      "gateway": "0x4F4495243837681061C4743b74B3eEdf548D56A5",
+      "finality": "finalized",
+      "blockNumber": 26745423,
+      "blockHash": "0xd8ee092f4e406264c3788d1543afa6a9a1169aaca36ef969022f839001bfc2a9",
+      "totalSupply": "0",
+      "sources": [
+        "https://ethereum-rpc.publicnode.com",
+        "https://eth.drpc.org"
+      ],
+      "errors": [
+        "[finalized] https://eth.llamarpc.com: <url> fetch failed"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "Fantom",
+      "chainId": 250,
+      "token": "0x9F32084c75676E752511e27d4b49573DfBdb7704",
+      "gateway": "0x304acf330bbE08d1e512eefaa92F6a57871fD895",
+      "finality": "head-12",
+      "blockNumber": 124571389,
+      "blockHash": "0x0005750f00001c65107bb18ba231b339e0b45affe35fe03d0260f516af201c4b",
+      "totalSupply": "110000000",
+      "sources": [
+        "https://rpcapi.fantom.network",
+        "https://rpc.fantom.network"
+      ],
+      "errors": [
+        "[finalized] https://fantom-rpc.publicnode.com: Unexpected end of JSON input",
+        "[head-12] https://fantom-rpc.publicnode.com: Unexpected end of JSON input"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "Moonbeam",
+      "chainId": 1284,
+      "token": "0x21C960a2948Af0599dEADD605cd47170E813857E",
+      "gateway": "0x4F4495243837681061C4743b74B3eEdf548D56A5",
+      "finality": "finalized",
+      "blockNumber": 16796696,
+      "blockHash": "0xc57e761b29c882d70c77ec21ee6aa74dda874aebc78bb9c5d3c4a6a577461c10",
+      "totalSupply": "0",
+      "sources": [
+        "https://moonbeam.api.onfinality.io/public"
+      ],
+      "errors": [
+        "[finalized] https://moonbeam-rpc.publicnode.com: Unexpected end of JSON input",
+        "[finalized] https://rpc.api.moonbeam.network: <url> eth_getBlockByNumber: taifoon gateway: The free allowance without a key (10 calls a "
+      ],
+      "activated": false,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "Polygon",
+      "chainId": 137,
+      "token": "0xdFFfe0C33b4011C4218acD61E68a62a32eaf9a8B",
+      "gateway": "0x6f015F16De9fC8791b234eF68D486d2bF203FBA8",
+      "finality": "head-12",
+      "blockNumber": 99971312,
+      "blockHash": "0x83c9acc837c5b163aca7a7ee8d66650c10b04814c77651517d163b73db96bcf5",
+      "totalSupply": "799569853607",
+      "sources": [
+        "https://1rpc.io/matic"
+      ],
+      "errors": [
+        "[finalized] https://1rpc.io/matic: <url> eth_getCode: historical state dffdbb48196732c62d011daa3edd9b195f37d174100ddcd3d1a56a",
+        "[finalized] https://polygon.drpc.org: <url> fetch failed",
+        "[finalized] https://polygon-bor-rpc.publicnode.com: <url> fetch failed",
+        "[head-12] https://polygon.drpc.org: <url> fetch failed",
+        "[head-12] https://polygon-bor-rpc.publicnode.com: <url> fetch failed"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "arbitrum",
+      "chainId": 42161,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 538148881,
+      "blockHash": "0xe9eeec3cd1357eef7e7ab21ff99fa4319cd9a25d1c5af1a94e9d6d6a38755fdb",
+      "totalSupply": "46233139",
+      "sources": [
+        "https://arb1.arbitrum.io/rpc"
+      ],
+      "errors": [
+        "[finalized] https://arbitrum.drpc.org: <url> eth_getCode: Unknown state. First available state is 1",
+        "[finalized] https://arbitrum-one-rpc.publicnode.com: <url> eth_getCode: Archive requests require a personal token. Get one at: <url>"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 77355855,
+      "blockHash": "0x48e0804d1b73cfb604f3eb35fd0dd5d8c02d388abf1d308f6e4120125d9fe0ef",
+      "totalSupply": "18665554674458",
+      "sources": [
+        "https://mainnet.base.org",
+        "https://base-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "binance",
+      "chainId": 56,
+      "token": "0x9F32084c75676E752511e27d4b49573DfBdb7704",
+      "gateway": "0x304acf330bbE08d1e512eefaa92F6a57871fD895",
+      "finality": "finalized",
+      "blockNumber": 142431803,
+      "blockHash": "0xb5faa19c0a3f3e2cdcdf57aed01cabb8058011686e8c2dafbe9407ce77c10fd9",
+      "totalSupply": "95288828",
+      "sources": [
+        "https://bsc-dataseed.bnbchain.org",
+        "https://bsc-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "blast",
+      "chainId": 81457,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": null,
+      "blockNumber": null,
+      "blockHash": null,
+      "totalSupply": null,
+      "sources": [],
+      "errors": [
+        "[finalized] https://rpc.blast.io: <url> fetch failed",
+        "[finalized] https://blast-rpc.publicnode.com: Unexpected token 'u', \"unsupporte\"... is not valid JSON",
+        "[head-12] https://rpc.blast.io: <url> fetch failed",
+        "[head-12] https://blast-rpc.publicnode.com: Unexpected token 'u', \"unsupporte\"... is not valid JSON"
+      ],
+      "activated": false,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "celo",
+      "chainId": 42220,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 86760233,
+      "blockHash": "0x893caaeabcd638fffcfa1c888178fcef65d42a668e0dd93d9beeb5cff528ab84",
+      "totalSupply": "2601915081920",
+      "sources": [
+        "https://forno.celo.org",
+        "https://celo.drpc.org"
+      ],
+      "errors": [
+        "[finalized] https://celo-rpc.publicnode.com: <url> eth_getCode: Archive requests require a personal token. Get one at: <url>"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "filecoin",
+      "chainId": 314,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 6678511,
+      "blockHash": "0x3d12a7f331c684b390bca60020d97922ac88e349f07ddb6068010183afc079b9",
+      "totalSupply": "0",
+      "sources": [
+        "https://api.node.glif.io/rpc/v1",
+        "https://rpc.ankr.com/filecoin"
+      ],
+      "errors": [
+        "[finalized] https://filecoin.chainup.net/rpc/v1: <url> fetch failed"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "fraxtal",
+      "chainId": 252,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 45925036,
+      "blockHash": "0xf6e4dcfca2cf1ce3035178eb8ac64f7b60d6d58c267c55d9055833387a14465f",
+      "totalSupply": "0",
+      "sources": [
+        "https://rpc.frax.com",
+        "https://fraxtal-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "kava",
+      "chainId": 2222,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 24189615,
+      "blockHash": "0xa7ca023da0211b6222623a64521c306d3cd78f14824650700578fd013e6640ba",
+      "totalSupply": "0",
+      "sources": [
+        "https://evm.kava.io",
+        "https://kava-evm-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "linea",
+      "chainId": 59144,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 33040164,
+      "blockHash": "0xa1a6702e98e0cb5761c91ef2fd33df4abe2a3646dc88c8d1f9c56e5c9a555549",
+      "totalSupply": "0",
+      "sources": [
+        "https://rpc.linea.build",
+        "https://linea.drpc.org"
+      ],
+      "errors": [
+        "[finalized] https://linea-rpc.publicnode.com: <url> eth_getCode: Archive requests require a personal token. Get one at: <url>"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "mantle",
+      "chainId": 5000,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 105265347,
+      "blockHash": "0x0312b17be38aefa22fe3627879011978cf5c2986bf0378f204056c82140bd005",
+      "totalSupply": "0",
+      "sources": [
+        "https://rpc.mantle.xyz"
+      ],
+      "errors": [
+        "[finalized] https://mantle.drpc.org: <url> eth_getBlockByNumber: Request timeout on the free plan, please upgrade to paid plan",
+        "[finalized] https://mantle-rpc.publicnode.com: <url> eth_getCode: historical state abeb13a87b4abab0ea6358f43e6add2b98247c085a20a3f9955891"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "optimism",
+      "chainId": 10,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 161531298,
+      "blockHash": "0x4c444c6437f9583bc6c7e32a92341ffbe05eeb03c0dececfafe79b3a7cd2cb5c",
+      "totalSupply": "13167202",
+      "sources": [
+        "https://mainnet.optimism.io"
+      ],
+      "errors": [
+        "[finalized] https://optimism.drpc.org: <url> HTTP 429",
+        "[finalized] https://optimism-rpc.publicnode.com: <url> eth_getCode: Archive requests require a personal token. Get one at: <url>"
+      ],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    },
+    {
+      "chain": "scroll",
+      "chainId": 534352,
+      "token": "0x2E6C05f1f7D1f4Eb9A088bf12257f1647682b754",
+      "gateway": "0xe432150cce91c13a887f7D836923d5597adD8E31",
+      "finality": "finalized",
+      "blockNumber": 37414747,
+      "blockHash": "0xc35eadd4a896aaa5bb5d994dd992a8fcb17a7db8327e96567c3e8664be821fee",
+      "totalSupply": "0",
+      "sources": [
+        "https://rpc.scroll.io",
+        "https://scroll.drpc.org",
+        "https://scroll-rpc.publicnode.com"
+      ],
+      "errors": [],
+      "activated": true,
+      "axelarPendingUregen": "0"
+    }
+  ],
+  "complete": false,
+  "regenActivatedOnAxelar": true,
+  "final": false,
+  "result": {
+    "escrow": "22583801426760",
+    "supply": "22583801426756",
+    "ownersSum": "22583801426756",
+    "evmEscrow": "22569390677905",
+    "evmSum": "22067304299154",
+    "evmSumInactive": "0",
+    "axelarAccounts": [
+      {
+        "address": "axelar12prpts3j40saegfp9r48603mrslt9z8mgn0y4a",
+        "amount": "9129313144"
+      },
+      {
+        "address": "axelar189un39w3v6fyter8wpskzvq5txvftg5vfrjm0n",
+        "amount": "4010000"
+      },
+      {
+        "address": "axelar1atuap9kfnt6y8ykvn3437e7j3z8qffh3y99n9a",
+        "amount": "119000"
+      },
+      {
+        "address": "axelar1esasltmhqtela28k5s6rkmxjtsm0hqkcx6yd23",
+        "amount": "1000000"
+      },
+      {
+        "address": "axelar1hyav29jdpmesg6mal7acmkpjdywjkvlsugtch3",
+        "amount": "3500000"
+      },
+      {
+        "address": "axelar1k4flz542uu5qlw7t069lqn7enylku4ger7nwd5",
+        "amount": "449066"
+      },
+      {
+        "address": "axelar1pqqfwns97rjltxd8858ts3f0djcurwa2mje6za",
+        "amount": "12000"
+      },
+      {
+        "address": "axelar1pr2tt0acq72fqx379v9cdxrrlsxx3sasl8r85n",
+        "amount": "113057"
+      },
+      {
+        "address": "axelar1qk4l7hv846w2e9kzlvk8d9j7c4wgdk53a0tfvt",
+        "amount": "1000"
+      },
+      {
+        "address": "axelar1t7kpmh5nlxxeqrvzlcf2j2laftpq0gvk5825w7",
+        "amount": "1312300"
+      },
+      {
+        "address": "axelar1v6s2ssda3p7667x5c5c0nn77rn7kkrc68ed7x5",
+        "amount": "2400"
+      },
+      {
+        "address": "axelar1w99d6y2c4v272ntg7lyr8c23a406q8rhmyc45g",
+        "amount": "501000"
+      },
+      {
+        "address": "axelar1y2gz8vgmfn0q7r9xssq7f6qpmyzzt86kye8jsr",
+        "amount": "5270415884"
+      }
+    ],
+    "axelarAccountsSum": "14410748851",
+    "unread": [
+      "blast"
+    ],
+    "l1Residual": "4",
+    "l1Explained": "0",
+    "l1Unresolved": "4",
+    "l1UnknownPackets": 2,
+    "l3Residual": "502086378751",
+    "partition": {
+      "evmCirculatingRead": "22067304299154",
+      "axelarEvmEscrowNotReadOnEvm": "502086378751",
+      "axelarAccounts": "14410748851",
+      "regenEscrowNotOnAxelar": "4"
+    },
+    "partitionSum": "22583801426760",
+    "verdicts": {
+      "l2_axelar_holders_sum_to_supply": true,
+      "partition_sums_to_escrow": true,
+      "escrow_covers_voucher_supply": true,
+      "evm_escrow_covers_evm_supply_read": true,
+      "l1_fully_explained": false,
+      "every_evm_chain_read": false,
+      "every_evm_read_finalized": false,
+      "every_evm_read_has_two_sources": false
+    },
+    "backing": "UNDETERMINED"
+  },
+  "escrowCounter": {
+    "sum": "35982128023853",
+    "counter": "35982128023853",
+    "difference": "0",
+    "ok": true
+  },
+  "axelarQueue": {
+    "chainsAnswered": 17,
+    "chains": 17,
+    "pendingUregen": "0"
+  }
+}
