@@ -16,8 +16,8 @@ contract AirdropTest is Test {
         token = new BridgedRegen(address(this));
     }
 
-    function leaf(address who, uint256 amt) internal pure returns (bytes32) {
-        return keccak256(bytes.concat(keccak256(abi.encode(who, amt))));
+    function leaf(address who, uint256 amt) internal view returns (bytes32) {
+        return keccak256(bytes.concat(keccak256(abi.encode(block.chainid, who, amt))));
     }
 
     function pair(bytes32 x, bytes32 y) internal pure returns (bytes32) {
@@ -29,9 +29,12 @@ contract AirdropTest is Test {
         p[0] = s;
     }
 
+    /// The airdrop is prefunded with the snapshot total (30) and holds no minting right.
     function make(uint256 cap) internal returns (RegenAirdrop d) {
-        d = new RegenAirdrop(token, pair(leaf(a, 10), leaf(b, 20)), cap);
-        token.grantRole(token.MINTER_ROLE(), address(d));
+        d = new RegenAirdrop(IERC20(address(token)), pair(leaf(a, 10), leaf(b, 20)), cap);
+        token.grantRole(token.MINTER_ROLE(), address(this));
+        token.mint(address(d), 30);
+        token.revokeRole(token.MINTER_ROLE(), address(this));
     }
 
     function test_claimPaysListedAccountOnce() public {

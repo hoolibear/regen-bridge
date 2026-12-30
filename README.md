@@ -11,6 +11,8 @@ Rescue plan for axlREGEN holders on Base after Axelar voted to drop Regen (deadl
 | `src/RegenAirdrop.sol` | Option B: push replacement token to snapshot holders |
 | `src/BridgedRegen.sol` | Replacement token (bREGEN, placeholder name) |
 | `script/snapshot.mjs` | Read-only holder list and Merkle root |
+| `verify/` | Read-only reconciliation of the Regen escrow against Axelar and every EVM chain that carries axlREGEN |
+| `docs/review-findings.md` | Independent review: what the escrow owes today, defects with tests, preconditions for the upgrade |
 
 ## Run
 
@@ -19,6 +21,9 @@ npm install
 git clone https://github.com/foundry-rs/forge-std lib/forge-std   # Foundry test library
 BASE_RPC_URL=https://mainnet.base.org forge test                   # without the URL, fork tests are skipped
 node script/snapshot.mjs                                           # writes snapshot/
+node verify/reconcile.mjs                                          # what the escrow owes, across every chain
+node --test verify/accounting.test.mjs
+VERIFY_RPC_URL=<another operator> node verify/verify-snapshot.mjs  # every listed balance against chain state at the snapshot block
 ```
 
 ## How Base to Regen works today
@@ -35,5 +40,6 @@ Holders can also just use app.axelar.network and do not need our contract.
 - [ ] Deadline and minimum amount for the migrator
 - [ ] New bridge (Hyperlane warp route; contract upload on Regen needs governance). **Not written.** Until it exists bREGEN cannot be redeemed
 - [ ] Grant `MINTER_ROLE` only after the matching REGEN is locked
-- [ ] Airdrop `cap` = snapshot total; contract holders handled separately
+- [ ] Airdrop is prefunded by the bridge's one mint and holds no minting right; fund it with `airdropFunding` (the wallet total) from the snapshot summary and nothing more, since it cannot return a surplus; contract holders handled separately, out of the rest of `escrowBacked`
+- [ ] Run `verify/verify-snapshot.mjs` on the final snapshot from a second RPC operator before the root is used
 - [ ] Audit
